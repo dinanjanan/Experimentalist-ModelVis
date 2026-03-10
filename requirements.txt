@@ -1,0 +1,8 @@
+matplotlib
+streamlit
+openpyxl
+pandas
+numpy
+scipy
+lmfit
+plotly
